@@ -1,0 +1,87 @@
+import { ArrowRight } from 'lucide-react';
+
+const FacebookIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+);
+const TwitterIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+);
+const InstagramIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+);
+const LinkedinIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+);
+import './Footer.css';
+
+const Footer = () => {
+  return (
+    <footer className="footer">
+      <div className="container">
+        <div className="footer-top">
+          
+          <div className="footer-col brand-col">
+            <a href="#home" className="footer-logo">
+              <span className="logo-main">RWANDA</span>
+              <span className="logo-sub">PROPERTIES</span>
+            </a>
+            <p className="footer-desc">
+              The premier real estate agency in Kigali, specializing in luxury homes, commercial spaces, and premium investment opportunities across Rwanda.
+            </p>
+            <div className="social-links">
+              <a href="#" aria-label="Facebook"><FacebookIcon /></a>
+              <a href="#" aria-label="Twitter"><TwitterIcon /></a>
+              <a href="#" aria-label="Instagram"><InstagramIcon /></a>
+              <a href="#" aria-label="LinkedIn"><LinkedinIcon /></a>
+            </div>
+          </div>
+
+          <div className="footer-col">
+            <h4 className="footer-heading">Properties</h4>
+            <ul className="footer-links">
+              <li><a href="#">Luxury Villas</a></li>
+              <li><a href="#">Modern Apartments</a></li>
+              <li><a href="#">Commercial Spaces</a></li>
+              <li><a href="#">Investment Land</a></li>
+              <li><a href="#">New Developments</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-col">
+            <h4 className="footer-heading">Quick Links</h4>
+            <ul className="footer-links">
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Our Services</a></li>
+              <li><a href="#why-rwanda">Why Invest in Rwanda</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-col newsletter-col">
+            <h4 className="footer-heading">Newsletter</h4>
+            <p className="newsletter-desc">Subscribe to receive the latest property updates and investment news in Kigali.</p>
+            <form className="newsletter-form" onSubmit={(e) => e.preventDefault()}>
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" aria-label="Subscribe">
+                <ArrowRight size={20} />
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+        <div className="footer-bottom">
+          <p>&copy; {new Date().getFullYear()} Rwanda Properties. All rights reserved.</p>
+          <div className="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <span className="divider">|</span>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
